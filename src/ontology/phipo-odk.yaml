@@ -2,6 +2,9 @@ id: phipo
 title: "Pathogen-Host Interactions Phenotype Ontology"
 github_org: PHI-base
 repo: phipo
+git_main_branch: master
+workflows:
+  - qc
 report_fail_on: none
 use_dosdps: TRUE
 dosdp_tools_options: "--obo-prefixes=true --restrict-axioms-to=logical"
@@ -18,7 +21,6 @@ export_formats:
   - obo
   - json
 import_group:
-  mirror_max_time_download: 600
   products:
     - id: ido
     - id: go
